@@ -59,7 +59,15 @@ At the project root, run the following command to start Laravel Sail:
 
 This will start all the necessary Docker containers in detached mode.
 
-### 5. Run Database Migrations
+### 5. Generate Application Key
+
+Generate the Laravel application encryption key:
+
+```bash
+./vendor/bin/sail artisan key:generate
+```
+
+### 6. Run Database Migrations
 
 Execute the database migrations to create the required tables:
 
@@ -90,6 +98,16 @@ Open a new terminal window and start the Laravel scheduler:
 ```bash
 ./vendor/bin/sail artisan schedule:work
 ```
+
+### 9. Access the Application
+
+Once all services are running, open your web browser and navigate to:
+
+```
+http://localhost
+```
+
+The application will be accessible on port 80 (default HTTP port).
 
 ## Usage
 
